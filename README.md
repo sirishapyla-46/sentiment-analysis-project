@@ -68,3 +68,6 @@ python sentiment_analysis.py
 - Score ≥ 0.05 → Positive
 - Score ≤ -0.05 → Negative
 - Between -0.05 and 0.05 → Neutral
+## Project Output
+
+![Sentiment Analysis Result](sentiment_results.png)
