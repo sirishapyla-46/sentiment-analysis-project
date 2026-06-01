@@ -1,0 +1,5 @@
+vaderSentiment
+textblob
+colorama
+pandas
+matplotlib
